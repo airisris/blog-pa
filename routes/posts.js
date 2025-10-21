@@ -133,7 +133,7 @@ router.delete("/:id", isAdminOrAuthor, async (req, res) => {
 });
 
 // publish post
-router.put("/:id/publish", isAdminOrAuthor, async (req, res) => {
+router.post("/:id/publish", isAdminOrAuthor, async (req, res) => {
   try {
     const id = req.params.id;
     const user = req.user;
